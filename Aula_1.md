@@ -1,1 +1,0 @@
-[Aula 1 ](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_1.pdf)
