@@ -1,1 +1,1 @@
-[Aula 1 em pdf](https://github.com/vrios/Intro-Linguagem-R/aula_1.pdf)
+[Aula 1 ](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_1.pdf)
