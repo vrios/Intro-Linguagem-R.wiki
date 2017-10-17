@@ -6,7 +6,7 @@ Primeiro, você precisa instalar os softwares necessários para o curso. As inst
 
 Depois, faça as [Atividades preliminares](https://github.com/vrios/Intro-Linguagem-R/wiki/Atividades-preliminares). Após isso, siga os tópicos abaixo, na ordem das aulas abaixo (as aulas serão disponibilizadas ao longo do curso)
 
-[Aula 1](https://github.com/vrios/Intro-Linguagem-R/wiki/Aula_1)
+[Aula 1](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_1.pdf)  
 Aula 2  
 Aula 3  
 
