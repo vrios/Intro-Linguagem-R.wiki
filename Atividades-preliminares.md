@@ -26,7 +26,7 @@ Digite no console, do lado do símbolo _>_, e aperte enter depois de cada linha.
   mean(x^2)  
   (mean(x^2))  
 ```
-
+Não há problema se você se sentir um pouco perdido ou perdida após fazer esta atividade, pois se você entendeu todo o código abaixo, você já sabe R :) A função deste exercício é lhe familiarizar com a interface, o programa e as mensagens de erro que vão aparecer. Não entre em pânico, nada do que tem no código abaixo vai fazer seu computador dar pau ou explodir :)  
 # Agora vamos simular uma análise estatística.    
 Execute os comandos abaixo e tente entender o que acontece. Não se assuste com as funções estatísticas, por enquanto tente entender o que cada linha faz de um modo geral, em termos de manipulação de dados. O que está sendo criado? O que está sendo calculado? Quando tiver dúvida sobre uma função, tente o comando `help(nomeDaFuncao)`.
 
@@ -40,6 +40,11 @@ Suponha que estamos interessados em saber se há uma relação linear entre o ta
   plot(x = Idade, y = TamanhoDaAsa)  
   modelo = lm(TamnhoDaAsa~Idade)  
   summary(modelo)  
+``` 
+
+##podemos também fazer essa análise na unha. antes de executar, tente entender o que cada linha quer dizer
+
+```r
   media.Idade = mean(Idade)  
   media.TamanhoDaAsa = mean(TamanhoDaAsa)  
   desvio.quadrado.Idade = (Idade - media.Idade)^2  
@@ -61,6 +66,9 @@ Suponha que estamos interessados em saber se há uma relação linear entre o ta
   ms.residuo = ss.residuo / df.residuo  
   f = ms.regressao/ms.residuo  
   r.quad = ss.regressao/ss.residuo  
+  ```
+## E agora, fazendo gráficos
+```r
   plot(TamanhoDaAsa ~ Idade, xlab = "Idade (décadas)",  
      ylab = "Comprimento (metros)",  
      main = "Tamanho da asa"  
@@ -80,6 +88,9 @@ Suponha que estamos interessados em saber se há uma relação linear entre o ta
   summary(modelo)  
   plot(Idade, modelo$residuals)  
   abline(h = 0)  
+```
+##Testando a significância e plotando
+```r
   test.dist = rnorm(length(TamanhoDaAsa), mean = media.TamanhoDaAsa, sd = sqrt(var(TamanhoDaAsa)))  
   qqnorm(TamanhoDaAsa); qqline(TamanhoDaAsa)  
   hist(modelo$residuals)  
@@ -91,5 +102,6 @@ Suponha que estamos interessados em saber se há uma relação linear entre o ta
   qt(1-0.05/2, df.residuo)  
   confint.lm(modelo)  
   prd<-predict(modelo, newdata = data.frame(Idade), interval = c("confidence"), level = 0.95, type = "response")  
-
-  ```
+```
+  
+ 
