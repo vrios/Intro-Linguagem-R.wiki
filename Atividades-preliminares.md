@@ -24,7 +24,7 @@ Digite no console, do lado do símbolo _>_, e aperte enter depois de cada linha.
   plot(x)  
   mean(x)  
   mean(x^2)  
-  (mean(x^2))  
+  mean(x)^2
 ```
 Não há problema se você se sentir um pouco perdido ou perdida após fazer esta atividade, pois se você entendeu todo o código abaixo, você já sabe R :) A função deste exercício é lhe familiarizar com a interface, o programa e as mensagens de erro que vão aparecer. Não entre em pânico, nada do que tem no código abaixo vai fazer seu computador dar pau ou explodir :)  
 # Agora vamos simular uma análise estatística.    
@@ -42,7 +42,7 @@ Suponha que estamos interessados em saber se há uma relação linear entre o ta
   summary(modelo)  
 ``` 
 
-##podemos também fazer essa análise na unha. antes de executar, tente entender o que cada linha quer dizer
+## Podemos também fazer essa análise na unha. Antes de executar, tente entender o que cada linha quer dizer
 
 ```r
   media.Idade = mean(Idade)  
@@ -89,7 +89,7 @@ Suponha que estamos interessados em saber se há uma relação linear entre o ta
   plot(Idade, modelo$residuals)  
   abline(h = 0)  
 ```
-##Testando a significância e plotando
+## Testando a significância e plotando
 ```r
   test.dist = rnorm(length(TamanhoDaAsa), mean = media.TamanhoDaAsa, sd = sqrt(var(TamanhoDaAsa)))  
   qqnorm(TamanhoDaAsa); qqline(TamanhoDaAsa)  
