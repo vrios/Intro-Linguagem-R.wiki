@@ -1,11 +1,9 @@
 # Atividades preliminares
 ## Primeiro de tudo, não entre em pânico.  
 
-Estas atividades servem para você se familiarizar com o R. Digite elas diretamente no console do R, sem usar ainda o RStudio. Não se preocupe se não entender tudo que está acontecendo, iremos nos debruçar sobre esses comandos na aula. Se você tiver problemas em executar os códigos abaixo, me envie um email. Por enquanto, preste atenção no que acontece no R quando você digita os comandos abaixo. Como primeira atividade, descreva o que acontece com suas palavras, como no exemplo a seguir:
+Estas atividades servem para você se familiarizar com o R. Digite elas diretamente no console do R, sem usar ainda o RStudio. Não se preocupe se não entender tudo que está acontecendo, iremos nos debruçar sobre esses comandos na aula. Se você tiver problemas em executar os códigos abaixo, me envie um email. Por enquanto, preste atenção no que acontece no R quando você digita os comandos abaixo. Como primeira atividade, descreva com suas palavraso que acontece , como no exemplo a seguir:
 
-`message("Hello World")`  
-
-Este comando é uma invocação tradicional dos deuses da informática e traz as bençãos de Murphy para nossas aulas.
+`message("Hello World")`   #Este comando é uma invocação tradicional dos deuses da informática e traz as bençãos de Murphy para nossas aulas.
 
 Digite no console, do lado do símbolo _>_, e aperte enter depois de cada linha.
 
