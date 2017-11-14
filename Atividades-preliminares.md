@@ -102,5 +102,5 @@ Suponha que estamos interessados em saber se há uma relação linear entre o ta
   prd<-predict(modelo, newdata = data.frame(Idade), interval = c("confidence"), level = 0.95, type = "response")  
 ```
   
-#NotaR
-Neste curso, usaremos o (Notar)[http://www.lage.ib.usp.br/notar/index.php], um sistema para notas automatizadas em cursos que utilizam a linguagem R desenvolvido por (Chalom, A., Prado, P. I. & Adalardo, A.)[https://github.com/lageIBUSP/notaR]. Você recebeu um email com seu login e senha. Faça seu primeiro acesso, altere sua senha e depois faça o exercício [101.4](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=29) para se familiarizar com a plataforma
+# NotaR  
+Neste curso, usaremos o [Notar](http://www.lage.ib.usp.br/notar/index.php), um sistema para notas automatizadas em cursos que utilizam a linguagem R desenvolvido por [Chalom, A., Prado, P. I. & Adalardo, A.](https://github.com/lageIBUSP/notaR). Você recebeu um email com seu login e senha. Faça seu primeiro acesso, altere sua senha e depois faça o exercício [101.4](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=29) para se familiarizar com a plataforma
