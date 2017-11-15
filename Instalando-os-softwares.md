@@ -5,7 +5,7 @@ No nosso curso usaremos o *R* e o *RStudio* para editar os códigos e realizar a
 O *R* possui uma distribuição base que tem uma interface básica chamada RGui (exceto em Linux), que vem com toda a funcionalidade necessária para se usar o programa.
 1. vá em [CRAN](https://cran.r-project.org/mirrors.html) e escolha um site próximo a você ([NBCGIB](http://nbcgib.uesc.br/mirrors/cran/) fica em Santa Cruz, BA).
 1. Escolha seu sistema operacional e siga as instruções (cada sistema instala de um jeito diferente).
-1. Na instalação, escolha aceitar as configurações padrão.
+1. Na instalação, escolha aceitar as configurações padrão. Se você usa Mac, talvez tenha que instalar o XCode, veja na App Store a versão adequada para seu sistema
 1. Pronto.
 
 ## Instalando o RStudio
