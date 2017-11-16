@@ -1,0 +1,7 @@
+Aula 2 - Criando e e manipulando dados, noções de programação I
+
+Slides em pdf:  <!-- [Aula 2](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_2.pdf)  -->
+
+Exercícios: <!-- [Aula 2](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_2.R)  -->
+
+Faça também os seguintes exercícios no site do IB-USP:<!-- [Aula 1](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:02_tutoriais:tutorial3:start)  -->
