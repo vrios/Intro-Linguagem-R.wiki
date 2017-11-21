@@ -36,7 +36,7 @@ Suponha que estamos interessados em saber se há uma relação linear entre o ta
 ## Agora vamos analisar:
 ```r
   plot(x = Idade, y = TamanhoDaAsa)  
-  modelo = lm(TamnhoDaAsa~Idade)  
+  modelo = lm(TamanhoDaAsa~Idade)  
   summary(modelo)  
 ``` 
 
