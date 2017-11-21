@@ -30,7 +30,7 @@ Provavelmente já tem uma versão do Git instalado, senão escolha uma opção a
 1. Baixe o instalador em [Git for Windows](https://git-for-windows.github.io/) .
 2. Execute o instalador e siga as instruções, aceitando as opções padrão.
 
-##Configurando o git
+## Configurando o Git  
 Para usar o Git, você precisa criar um nome de usuário e um email que serão usados para identificar todas suas ações. Para isso, abra uma janela de terminal, ou a janela do Git for Windows (veja em Programas -> Git -> Gith Bash , e digite as linhas abaixo, substituindo `myName` pelo seu nome de usuário e `MyEmail` pelo seu endereço de email. Seu nome tem de vir entre aspas.
 
 1. `git config --global user.name "myName"`
