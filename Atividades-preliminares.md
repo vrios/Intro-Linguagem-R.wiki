@@ -29,7 +29,7 @@ Não há problema se você se sentir um pouco perdido ou perdida após fazer est
 Execute os comandos abaixo e tente entender o que acontece. Não se assuste com as funções estatísticas, por enquanto tente entender o que cada linha faz de um modo geral, em termos de manipulação de dados. O que está sendo criado? O que está sendo calculado? Quando tiver dúvida sobre uma função, tente o comando `help(nomeDaFuncao)`.
 
 ## Primeiro vamos gerar os dados:
-Suponha que estamos interessados em saber se há uma relação linear entre o tamanho de um dragão e sua idade. Para isso, enviamos um estagiário de IC para, educadamente, medir os dragões do reino, em metros, e perguntar a eles suas idades, em décadas. Após retornar (um tanto chamuscado), nosso estagiário mediu encontrou os seguintes dados:   
+Suponha que estamos interessados em saber se há uma relação linear entre o tamanho de um dragão e sua idade. Para isso, enviamos um estagiário de IC para, educadamente, medir os dragões do reino, em metros, e perguntar a eles suas idades, em décadas. Após retornar (um tanto chamuscado), nosso estagiário encontrou os seguintes dados:   
 `Idade = c(3.0, 4.0, 5.0, 6.0, 8.0, 9.0, 10.0, 11.0, 12.0, 14.0, 15.0, 16.0, 17.0)`  
 `TamanhoDaAsa = c(1.4, 1.5, 2.2, 2.4, 3.1, 3.2, 3.2, 3.9, 4.1, 4.7, 4.5, 5.2, 5.0)`  
 
