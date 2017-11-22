@@ -5,7 +5,7 @@ Slides em html:  [aula_2.html](https://raw.githubusercontent.com/vrios/Intro-Lin
 
 Exercícios: [aula_2.R](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_2.R) 
 
-Leia e faça os exercícios da seguinte página no site do [Introdução à Linguagem R para Pós-Graduandos em Ecologia e Áreas Afins](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:02_tutoriais:tutorial4:start) do IB-USP, **somente a parte "Conferindo dataframes**. O resto da página é tema da aula de análises exploratórias. Salve os exercícios num script e envie para o email da disciplina
+Leia e faça os exercícios da seguinte página no site do [Introdução à Linguagem R para Pós-Graduandos em Ecologia e Áreas Afins](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:02_tutoriais:tutorial4:start) do IB-USP, **somente a parte "Conferindo dataframes**. O resto da página é tema da aula de análises exploratórias. Caso não consiga baixar os arquivos necessários, clique no link deles com botão direito e escolha "salvar conteúdo do link". Salve os exercícios num script e envie para o email da disciplina
 
 Faça também os seguintes exercícios no NotaR:
 
