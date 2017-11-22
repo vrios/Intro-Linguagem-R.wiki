@@ -1,5 +1,6 @@
 Aula 1 - Introdução ao R  
 Slides em pdf:  [Aula 1](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_1.pdf)
+Slides em html:  [Aula 1](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_1.html)
 
 Exercícios: Siga o script a seguir, digitando os comandos no seu RStudio, e comentando cada linha de código, dizendo o que ela faz (utilize o símbolo # para inserir um comentário)[script](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_1.R) 
 
