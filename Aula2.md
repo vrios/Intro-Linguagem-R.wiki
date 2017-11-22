@@ -1,11 +1,24 @@
 Aula 2 - Criando e e manipulando dados
-Slides em pdf:  <!-- [Aula 2](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_2.pdf)  -->
+Slides em pdf:  [aula_2.pdf](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_2.pdf)  
 
-Exercícios: <!-- [Aula 2](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_2.R)  -->
-Leia a seguinte página no site do <!--[Introdução à Linguagem R para Pós-Graduandos em Ecologia e Áreas Afins](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:03_apostila:04-dados#entrada_de_dados_diretamente_no_r)--> do IB-USP 
+Exercícios: [aula_2.R](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_2.R) 
+
+Leia e faça os exercícios da seguinte página no site do [Introdução à Linguagem R para Pós-Graduandos em Ecologia e Áreas Afins](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:02_tutoriais:tutorial4:start) do IB-USP, **somente a parte "Conferindo dataframes**. O resto da página é tema da aula de análises exploratórias. Salve os exercícios num script e envie para o email da disciplina
 
 Faça também os seguintes exercícios no NotaR:
-<!-- [link](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=23)  -->
-<!-- [link](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=35) -->
-<!-- [link](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=57)  -->
 
+[102.4 Área basal](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=17)
+
+[101.6 Objetos de Data](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=18)
+
+[102.5 Variância na unha](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=5)
+
+[103.0 Indexação de vetores](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=57)
+
+[102.1 Biomassa de Árvores](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=19 )
+
+[106.2 ANOVA na unha](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=28) **opcional**
+
+[103.1 Distância entre cidades](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=23) **opcional**
+
+[103.8 De vetor a data.frame ordenado](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=35) **opcional** dica: use a função order() e a função sample()
