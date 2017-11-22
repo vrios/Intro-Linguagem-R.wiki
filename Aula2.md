@@ -1,5 +1,7 @@
-Aula 2 - Criando e e manipulando dados
-Slides em pdf:  [aula_2.pdf](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_2.pdf)  
+Aula 2 - Criando e e manipulando dados  
+Slides em pdf:  [aula_2.pdf](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_2.pdf) (pode ter erros de formatação do código)    
+Slides em html:  [aula_2.html](https://raw.githubusercontent.com/vrios/Intro-Linguagem-R/master/aula_2.html) (clique com o botão direito, depois em salvar como)
+
 
 Exercícios: [aula_2.R](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_2.R) 
 
