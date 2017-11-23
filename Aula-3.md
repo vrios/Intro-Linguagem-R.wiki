@@ -5,3 +5,5 @@ Slides em html:  [aula_3.html](https://raw.githubusercontent.com/vrios/Intro-Lin
 
 
 Exercícios: [aula_2.R](https://github.com/vrios/Intro-Linguagem-R/blob/master/aula_3.R) 
+
+NotaR: [103.4](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=22)
