@@ -1,5 +1,4 @@
-# Aula 3
-Aula 3 - Gráficos  
+Aula 4 - Gráficos  
 Slides em pdf: [aula_4.pdf](https://github.com/vrios/Intro-Linguagem-R/blob/master/aulas/aula_4/aula_3.pdf) (pode ter erros de formatação do código)  
 Slides em html:  [aula_4.html](https://raw.githubusercontent.com/vrios/Intro-Linguagem-R/master/aulas/aula_4/aula_4.html) (clique com o botão direito neste link, depois em salvar como. se você estiver usando Edge ou Explorer, talvez tenha de alterar a extensão do arquivo de txt para html)
 
@@ -8,3 +7,6 @@ Exercícios:
 Leia e faça os exercícios da seguinte página no site do [Introdução à Linguagem R para Pós-Graduandos em Ecologia e Áreas Afins](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:03_apostila:05a-graficos) do IB-USP.  
 [aula_4.R](https://github.com/vrios/Intro-Linguagem-R/blob/master/aulas/aula_4/aula_4.R) 
 
+Opcional: 
+Leia e faça os exercícios da seguinte página no site do [Introdução à Linguagem R para Pós-Graduandos em Ecologia e Áreas Afins](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:03_apostila:10-graficos02) do IB-USP. 
+http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:03_apostila:10-graficos02
