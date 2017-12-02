@@ -10,4 +10,4 @@ Leia e faça os exercícios da seguinte página no site do "Introdução à Ling
 
 Opcional: 
 Leia e faça os exercícios da seguinte página no site do [Introdução à Linguagem R para Pós-Graduandos em Ecologia e Áreas Afins](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:03_apostila:10-graficos02) do IB-USP. 
-http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:03_apostila:10-graficos02
+
