@@ -2,6 +2,10 @@ Aula 5 - Análise exploratória
 Slides em pdf:  [aula_5.pdf](https://github.com/vrios/Intro-Linguagem-R/blob/master/aulas/aula_5/aula_5.pdf) (pode ter erros de formatação do código)    
 Slides em html:  [aula_5.html](https://raw.githubusercontent.com/vrios/Intro-Linguagem-R/master/aulas/aula_5/aula_5.html) (clique com o botão direito neste link, depois em salvar como. Se você estiver usando Edge ou Explorer, talvez tenha de alterar a extensão do arquivo de txt para html)
 
-Leia e faça todos os exercícios da seguinte página no site do [Introdução à Linguagem R para Pós-Graduandos em Ecologia e Áreas Afins](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:02_tutoriais:tutorial4:start) do IB-USP,  Caso não consiga baixar os arquivos necessários, clique no link deles com botão direito e escolha "salvar conteúdo do link". Salve os exercícios num script comentado e envie para o email da disciplina
+Leia e faça todos os exercícios das seguintes páginas no site do
+ [1](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:02_tutoriais:tutorial4:start) 
+[2](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:01_curso_atual:exercicios4)
+[3](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:03_apostila:05-exploratoria)
+do IB-USP,  Caso não consiga baixar os arquivos necessários, clique no link deles com botão direito e escolha "salvar conteúdo do link". Salve os exercícios num script comentado e envie para o email da disciplina
 
 Leia o artigo: [A protocol for data exploration to avoid common statistical problems](http://onlinelibrary.wiley.com/doi/10.1111/j.2041-210X.2009.00001.x/pdf)
