@@ -3,9 +3,9 @@ Slides em pdf:  [aula_5.pdf](https://github.com/vrios/Intro-Linguagem-R/blob/mas
 Slides em html:  [aula_5.html](https://raw.githubusercontent.com/vrios/Intro-Linguagem-R/master/aulas/aula_5/aula_5.html) (clique com o botão direito neste link, depois em salvar como. Se você estiver usando Edge ou Explorer, talvez tenha de alterar a extensão do arquivo de txt para html)
 
 NotaR:
-[104.1 Rios](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=30)
-[103.9 Lembrando matrizes e listas](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=37)
-[106.1 Crie seus dados](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=20)
+[104.1 Rios](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=30)  
+[103.9 Lembrando matrizes e listas](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=37)  
+[106.1 Crie seus dados](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=20)  
 
 
 Leia e faça todos os exercícios das seguintes páginas 
