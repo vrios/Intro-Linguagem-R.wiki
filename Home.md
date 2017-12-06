@@ -10,6 +10,7 @@ Depois, faça as [Atividades preliminares](https://github.com/vrios/Intro-Lingua
 [Aula 2](https://github.com/vrios/Intro-Linguagem-R/wiki/Aula-2)  
 [Aula 3](https://github.com/vrios/Intro-Linguagem-R/wiki/Aula-3)  
 [Aula 4](https://github.com/vrios/Intro-Linguagem-R/wiki/Aula-4)  
+[Aula 5](https://github.com/vrios/Intro-Linguagem-R/wiki/Aula-5)  
 ### Créditos
 Este curso é inspirado no curso ministrado pelo professor Alexandre Adalardo da Universidade de São Paulo, [Introdução à Linguagem R para Pós-Graduandos em Ecologia e Áreas Afins](http://ecologia.ib.usp.br/bie5782/doku.php?id=start), que recomendo fortemente e do qual tive o prazer de ser monitor. Além disso, quando algum código tiver sido retirado de algum site, a fonte estará especificada no script. Todo o material aqui é disponibilizado sob a licença GNU General Public License v3.0, basicamente você pode copiar e modificar, desde que atribua a fonte e mantenha o código aberto. Mais detalhes [aqui](https://github.com/vrios/Intro-Linguagem-R/wiki/Licença)
 
