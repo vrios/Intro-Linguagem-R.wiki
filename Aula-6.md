@@ -5,8 +5,8 @@ Slides em html:  [aula_6.html](https://raw.githubusercontent.com/vrios/Intro-Lin
 
 Leia e faça todos os exercícios das seguintes páginas 
 [1](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:02_tutoriais:tutorial8:start) 
-[2](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:01_curso_atual:exercicios9)
-no site do IB-USP. Salve os exercícios num script, **comentando cada linha** e envie para o email da disciplina
+[2](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:01_curso_atual:exercicios9) 
+no site do IB-USP. Salve os exercícios num script, **comentando cada linha** e envie para o email da disciplina. Nota: link para o NotaR no site da USP está quebrado, use os links abaixo. Ignore a data limite no site da USP
 
 NotaR:
 [109.1 Funções simples](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=25)  
