@@ -12,4 +12,4 @@ NotaR:
 [109.1 Funções simples](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=25)  
 [109.3 Índice de diversidade de espécies](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=26)  
 
-Extra: Resolva o seguinte script e mande **comentando cada linha** para o email da disciplina
+Extra: Resolva o seguinte script[aula_6.R](https://github.com/vrios/Intro-Linguagem-R/blob/master/aulas/aula_6/aula_6.R) e mande **comentando cada linha** para o email da disciplina
