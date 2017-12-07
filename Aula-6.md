@@ -4,7 +4,7 @@ Slides em html:  [aula_6.html](https://raw.githubusercontent.com/vrios/Intro-Lin
 
 
 Leia e faça todos os exercícios das seguintes páginas 
-[1](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:02_tutoriais:tutorial8:start) 
+[1](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:02_tutoriais:tutorial8:start) (exceto a parte com a função debug, no final)
 [2](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:01_curso_atual:exercicios9) 
 no site do IB-USP. Salve os exercícios num script, **comentando cada linha** e envie para o email da disciplina. Nota: link para o NotaR no site da USP está quebrado, use os links abaixo. Ignore a data limite no site da USP
 
