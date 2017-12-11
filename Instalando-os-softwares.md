@@ -39,4 +39,4 @@ Para usar o Git, você precisa criar um nome de usuário e um email que serão u
 Nós usaremos o Git por dentro do RStudio, então não precisamos nos preocupar com outras configurações por enquanto.
 
 ### Criando uma conta do GitHub
-Uma das grandes utilidades do Git é a possibilidade de usar um repositório online para seus códigos, resumidamente, um site de backup externo que pode ou não ser de acesso público. Existem vários repositórios online e gratuitos, os principais sendo [Github](github.com), [Bitbucket](bitbucket.com) e [GitLab](gitlab.com). Na aula, iremos falar mais sobre eles, mas por enquanto, recomendo criar uma conta do [GitHub](github.com).
+Uma das grandes utilidades do Git é a possibilidade de usar um repositório online para seus códigos, resumidamente, um site de backup externo que pode ou não ser de acesso público. Existem vários repositórios online e gratuitos, os principais sendo [Github](https://github.com/), [Bitbucket](https://bitbucket.com) e [GitLab](https://gitlab.com). Na aula, iremos falar mais sobre eles, mas por enquanto, recomendo criar uma conta do [GitHub](https://github.com/).
