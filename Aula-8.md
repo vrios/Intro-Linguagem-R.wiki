@@ -13,7 +13,7 @@ Se quiser entender a matemática por detrás dos modelos, e as diferentes varia�
 Leia e faça os seguintes exercícios no NotaR:  
 [202.4 Eucaliptos](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=43)  
 [107.1 Altura na Infância e Na Vida Adulta](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=8)  
-[107.3 Resíduos de Iris](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=33)   
+
  
 Opcionais:   
 [107.3 Resíduos de Iris](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=33)   
