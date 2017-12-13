@@ -11,13 +11,13 @@ Leia e faça os seguintes exercícios no site do IB-USP:
 Se quiser entender a matemática por detrás dos modelos, e as diferentes variações entre delineamentos de modelos lineares, leia a [Apostila](http://ecologia.ib.usp.br/bie5782/doku.php?id=bie5782:03_apostila:06-modelos)  
 
 Leia e faça os seguintes exercícios no NotaR:  
-[202.4 Eucaliptos](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=43)
+[202.4 Eucaliptos](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=43)  
 [107.1 Altura na Infância e Na Vida Adulta](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=8)  
 [107.3 Resíduos de Iris](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=33)  
 [107.4 Pressão e temperatura](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=38)  
 [107.5 Seriemas e Carcarás](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=32)  
-Opcionais: 
+Opcionais:   
 [202.1 Distribuição uniforme](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=40)  
-[202.2 Distribuição exponencial](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=41)
-[202.3 Três espécies](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=42)
+[202.2 Distribuição exponencial](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=41)  
+[202.3 Três espécies](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=42)  
 
