@@ -16,8 +16,9 @@ Leia e faça os seguintes exercícios no NotaR:
 [107.3 Resíduos de Iris](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=33)   
  
 Opcionais:   
+[107.3 Resíduos de Iris](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=33)   
 [107.4 Pressão e temperatura](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=38)  
-[107.5 Seriemas e Carcarás](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=32)
+[107.5 Seriemas e Carcarás](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=32)  
 [202.1 Distribuição uniforme](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=40)  
 [202.2 Distribuição exponencial](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=41)  
 [202.3 Três espécies](http://www.lage.ib.usp.br/notar/exercicio.php?exerc=42)  
